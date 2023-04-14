@@ -1,5 +1,4 @@
-##Team 1 Introduction
-
+#Team 1 Introduction
 |Sl.No|Roll no.|USN|Name|Phone no.| 
 |1.|1002|01fe22bcs081|Namith Vaidyamath|9448858296|
 |2.|1004|01fe22bcs083|Shivani Hiremath|9481490236|
