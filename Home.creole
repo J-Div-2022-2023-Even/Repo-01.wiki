@@ -2,9 +2,9 @@
 
 |sl.No|USN|Name|Phone no.| 
 |1.|01fe22bcs081|Namith Vaidyamath|9448858296|
-|2.|01fe22bcs083|Shivani Hiremath||
-|3.|01fe22bcs102|Vachana Kudasomannavar||
-|4.|01fe22bcs110|Rohit M R||
-|5.|01fe22bev030|Amogh Purohit||
+|2.|01fe22bcs083|Shivani Hiremath|9481490236|
+|3.|01fe22bcs102|Vachana Kudasomannavar|9731994396|
+|4.|01fe22bcs110|Rohit M R|9148018134|
+|5.|01fe22bev030|Amogh Purohit|9483971515|
 
 
