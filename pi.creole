@@ -73,5 +73,17 @@ The setup consists of a single DC motor connected to a rubberized wheel(to impro
 
 
 
+**Components used:**
+*Wheel
+*metallic frame
+*DC motor
+*gear system
+*micro- controller
+*ultrasonic sensor
+*batteries
+*wires for connection
+
+
+
 **Reference:**
-[Tight Rope Bot](https://www.youtube.com/shorts/-P_WYdzcOKE)
+https://www.youtube.com/shorts/-P_WYdzcOKE
