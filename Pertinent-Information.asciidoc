@@ -1,4 +1,4 @@
 ## Rope climbing/walking robot
 ### Videos Referred
-###Parts Used
-###Mechanism
+<h3>Parts Used</h3>
+<h3>Mechanism</h3>
