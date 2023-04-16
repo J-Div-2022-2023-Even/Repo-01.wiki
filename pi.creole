@@ -70,5 +70,8 @@ https://www.youtube.com/watch?v=TODMavdlakw
 
 ** Mechanism:**
 The setup consists of a single DC motor connected to a rubberized wheel(to improve gripping), an Arduino board and an ultrasonic sensor is housed in a metallic frame,gears are used to increase the torque. The systems heavier parts are located at the bottom of the housing causing allowing the wheel that spins at the top to firmly spin. The ultrasonic sensor detects obstacles and the Arduino is programmed such that it the bot stops upon nearing one.
+
+
+
 **Reference:**
 [Tight Rope Bot](https://www.youtube.com/shorts/-P_WYdzcOKE)
