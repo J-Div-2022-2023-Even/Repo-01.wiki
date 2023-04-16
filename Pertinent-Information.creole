@@ -44,7 +44,7 @@ https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=12s&ab_channel=MechSEIllinois
 
 ** Plan 2: Horizontally climbing bot using four wheels**
 
-![image](https://user-images.githubusercontent.com/130586762/232325100-861c3096-9a9f-4b2e-aef4-3ed9b6e8d8bc.png)
+https://user-images.githubusercontent.com/130586762/232325100-861c3096-9a9f-4b2e-aef4-3ed9b6e8d8bc.png
 
 **Construction and mechanism:**
 
