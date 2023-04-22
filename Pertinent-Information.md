@@ -67,9 +67,9 @@ This model has a set of four wheels, of which 2 are rotating and other 2 are non
 https://www.youtube.com/watch?v=TODMavdlakw
 
 
-** Plan 3:**
+**Plan 3:**
 
-** Mechanism:**
+**Mechanism:**
 The setup consists of a single DC motor connected to a rubberized wheel(to improve gripping), an Arduino board and an ultrasonic sensor is housed in a metallic frame,gears are used to increase the torque. The systems heavier parts are located at the bottom of the housing causing allowing the wheel that spins at the top to firmly spin. The ultrasonic sensor detects obstacles and the Arduino is programmed such that it the bot stops upon nearing one.
 
 
