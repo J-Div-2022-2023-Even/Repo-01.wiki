@@ -9,7 +9,8 @@ A rope climbing bot typically works by using specialized gripping mechanisms or 
 
 **Plan 1:**
 
-(https://user-images.githubusercontent.com/130586762/232323406-1b29e407-44f1-45ff-bf73-df7cc62b3558.jpeg)
+![232323406-1b29e407-44f1-45ff-bf73-df7cc62b3558](https://user-images.githubusercontent.com/130586762/233772641-721f16f7-bb40-4f29-813a-b2d3364c1acd.jpeg)
+
 
 ** Mechanism:**
 This rope crawling bot uses two wheels to grip the rope and one of them is motorized, controlled by an arduino, works on a simple yet effective mechanism.
