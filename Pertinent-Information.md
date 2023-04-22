@@ -55,13 +55,12 @@ This model has a set of four wheels, of which 2 are rotating and other 2 are non
 
 **Components used:**
 
-|Components| Specifications |Quantity|
-|Wheels |  none  | 4 |
-|DC Motor|  -  | 1|
-|Servo motors | 150 rpm| 1|
-|Batteries|  15 V | 2|
-|Switches| -  | 2|
-|Chassis |  - | - |
+* Wheels 
+* DC Motor
+* Servo motors 
+* Batteries 
+* Switches 
+* Chassis 
 
 **Reference:**
 https://www.youtube.com/watch?v=TODMavdlakw
