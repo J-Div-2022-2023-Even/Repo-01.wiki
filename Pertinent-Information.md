@@ -45,7 +45,7 @@ https://www.youtube.com/watch?v=pgtKwCLNf2Y&t=12s&ab_channel=MechSEIllinois
 
 ** Plan 2:**
 
-https://user-images.githubusercontent.com/130586762/232325100-861c3096-9a9f-4b2e-aef4-3ed9b6e8d8bc.png
+![232325100-861c3096-9a9f-4b2e-aef4-3ed9b6e8d8bc](https://user-images.githubusercontent.com/130586762/233772819-389ef429-c691-4d39-a08d-6e2bf9d88c20.png)
 
 **Construction and mechanism:**
 
