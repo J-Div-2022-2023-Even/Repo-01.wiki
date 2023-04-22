@@ -1,6 +1,6 @@
 **ROPE WALKING BOT**
 
-A robot that is made to move over a rope or cable is known as a rope walking bot
+A rope climbing bot typically works by using specialized gripping mechanisms or suction cups to attach itself to a rope, and then using a combination of motorized movement and supports it climbs up or down the rope.
 
 **Applications:**
 * Rope walking robots can be used to examine and maintain high-voltage power lines, which are frequently found in outlying or difficult-to-reach locations. In order to find damage, corrosion, or other problems with the lines, the robots can be fitted with cameras and other sensors.
