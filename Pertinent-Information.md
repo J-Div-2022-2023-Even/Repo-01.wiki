@@ -12,7 +12,7 @@ A rope climbing bot typically works by using specialized gripping mechanisms or 
 ![232323406-1b29e407-44f1-45ff-bf73-df7cc62b3558](https://user-images.githubusercontent.com/130586762/233772641-721f16f7-bb40-4f29-813a-b2d3364c1acd.jpeg)
 
 
-** Mechanism:**
+**Mechanism:**
 This rope crawling bot uses two wheels to grip the rope and one of them is motorized, controlled by an arduino, works on a simple yet effective mechanism.
 The bot consists of two wheels, each with a diameter slightly larger than the diameter of the rope it will climb. The wheels are spaced apart by a distance that allows the rope to pass between them without getting stuck. One of the wheels is motorized, and the other is free-spinning.The motorized wheel is connected to a DC motor, which is controlled by an arduino board. The arduino board is programmed to control the speed and direction of the motor, based on input from sensors or a remote controller.
 To climb the rope, the bot positions itself at the bottom of the rope, with the motorized wheel touching the rope. The free-spinning wheel is kept slightly above the rope, to prevent it from touching the rope and creating unnecessary friction.
@@ -20,7 +20,7 @@ The motor is then activated, and the motorized wheel starts rotating. The rotati
 The arduino board monitors the position of the bot on the rope, using sensors or a feedback mechanism, and adjusts the speed and direction of the motor accordingly, to ensure smooth and steady climbing.
 To descend the rope, the motor is reversed, and the bot is allowed to move down the rope under the force of gravity.
 
-** Components used:**
+**Components used:**
 
 • Arduino 
 
