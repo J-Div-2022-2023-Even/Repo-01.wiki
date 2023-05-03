@@ -13,7 +13,7 @@ Cost | 5
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
 -- | -- | -- | -- | -- | -- | --
-Safety | 8 |   | Datum | 8 |   |  
+Safety | 8 |   | Datum | + |   |  
 Ease of use | 7 |   | Datum | 0 |   |  
 Portability | 4 |   | Datum | - |   |  
 Use of standard parts | 5 |   | Datum | 0 |   |  
