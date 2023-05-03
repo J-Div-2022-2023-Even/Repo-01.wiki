@@ -32,7 +32,7 @@ Objective | Score Allocated | Justification for the Score
 Safety | 0 |Reference
 Ease of Use | 0  | Reference
 Portability | 0 | Reference
-Use of Standard Parts | 0  |  Reference
+Use of Standard Parts | 0  | Reference
 Cost | 0  | Reference
 
 ## Design 3
