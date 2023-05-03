@@ -31,7 +31,7 @@ Ease of Use | 0  |  It is loaded manually.
 Portability |  -4 | The bot has to be dismantled to port the bot. 
 Use of Standard Parts | 0  |similar standard parts are used.
 Cost | -5  | Thermal sensors are used making it expensive.
-
+(file:///C:/Users/Dell/Downloads/20230503_224913.jpg)
 ## Design 2
 Objective | Score Allocated | Justification for the Score
 -- | -- | --
@@ -40,7 +40,7 @@ Ease of Use | 0  | Reference
 Portability | 0 | Reference
 Use of Standard Parts | 0  | Reference
 Cost | 0  | Reference
-(file:///C:/Users/Dell/Downloads/20230503_224913.jpg)
+
 
 ## Design 3
 Objective | Score Allocated | Justification for the Score
