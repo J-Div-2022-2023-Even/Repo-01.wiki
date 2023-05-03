@@ -31,6 +31,7 @@ Ease of Use | 0  |  It is loaded manually.
 Portability |  4 | The bot has to be dismantled to port the bot. 
 Use of Standard Parts | 0  |similar standard parts are used.
 Cost | -5  | Thermal sensors are used making it expensive.
+
 ![WhatsApp Image 2023-05-03 at 11 05 32 PM](https://user-images.githubusercontent.com/130586762/235999839-83f43091-eeab-489d-8975-805bac3a2914.jpeg)
 
 
@@ -52,6 +53,7 @@ Ease of Use | 0  |  It is loaded manually.
 Portability |  -4 | It is H shaped, and weighs more. 
 Use of Standard Parts | 0  |  Almost same standard parts are used.
 Cost | -5  | It uses thermal sensor to detect humans, which is very expensive.
+
 ![WhatsApp Image 2023-05-03 at 9 23 31 PM](https://user-images.githubusercontent.com/130586762/235971082-27776d58-1273-4837-ba06-40835c8cfc38.jpeg)
 
 ## Design 4
