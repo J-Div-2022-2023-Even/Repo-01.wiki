@@ -61,6 +61,9 @@ Cost | -5  | It uses thermal sensor to detect humans, which is very expensive.
 
 ## Design 5
 
+# Function Cluster
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/130586762/236020481-270214aa-1f92-4231-910d-b5f748bcc1d3.png">
+
 # Subsystem List
 <html>
 <body>
@@ -69,7 +72,7 @@ SL. No. | Subsystem
 -- | --
 1 | Motion of bot
 2 | Adhering to the rope
-3 | Detecting humans
+3 | Detection
 4 | Dropping payload
 
 # Interaction Details
