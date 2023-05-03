@@ -18,8 +18,8 @@ Ease of use | 7 |  0 | Datum | 0 |   |  
 Portability | 4 | +  | Datum | - |   |  
 Use of standard parts | 5|  0 | Datum | 0 |   |  
 Cost | 5 | -  | Datum | - |   |  
-Score(+) |   4|  | 0  | 8 |   |  
-Score (-) | 5  |  | 0  | 9 |   |  
+Score(+) |   | 4 | 0  | 8 |   |  
+Score (-) |  | 5 | 0  | 9 |   |  
 Total |   |  -1 |  | -1 |   |  
 
 # Justification for score
