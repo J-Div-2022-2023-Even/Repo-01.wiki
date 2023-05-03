@@ -43,9 +43,8 @@ Ease of Use | 0  | Reference
 Portability | 0 | Reference
 Use of Standard Parts | 0  | Reference
 Cost | 0  | Reference
+
 ![WhatsApp Image 2023-05-03 at 23 43 17](https://user-images.githubusercontent.com/130595901/236008649-ca61286c-2f32-48f2-80e8-ab8946fc5314.jpg)
-
-
 
 ## Design 3
 Objective | Score Allocated | Justification for the Score
