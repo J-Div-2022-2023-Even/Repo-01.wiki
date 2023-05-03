@@ -31,6 +31,8 @@ Ease of Use | 0  |  It is loaded manually.
 Portability |  -4 | The bot has to be dismantled to port the bot. 
 Use of Standard Parts | 0  |similar standard parts are used.
 Cost | -5  | Thermal sensors are used making it expensive.
+![WhatsApp Image 2023-05-03 at 11 05 32 PM](https://user-images.githubusercontent.com/130586762/235999839-83f43091-eeab-489d-8975-805bac3a2914.jpeg)
+
 
 ## Design 2
 Objective | Score Allocated | Justification for the Score
