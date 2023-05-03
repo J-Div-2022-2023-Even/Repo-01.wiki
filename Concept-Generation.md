@@ -28,7 +28,7 @@ Objective | Score Allocated | Justification for the Score
 -- | -- | --
 Safety | 0 |4 gripped wheels are used in the design,where 2 are vertical and free moving and other 2 are horizontal and motorized giving it maximum stability
 Ease of Use | 0  |  It is loaded manually.
-Portability |  -4 | The bot has to be dismantled to port the 
+Portability |  -4 | The bot has to be dismantled to port the bot. 
 Use of Standard Parts | 0  |similar standard parts are used.
 Cost | -5  | Thermal sensors are used making it expensive.
 
@@ -40,7 +40,7 @@ Ease of Use | 0  | Reference
 Portability | 0 | Reference
 Use of Standard Parts | 0  | Reference
 Cost | 0  | Reference
-
+(file:///C:/Users/Dell/Downloads/20230503_224913.jpg)
 
 ## Design 3
 Objective | Score Allocated | Justification for the Score
