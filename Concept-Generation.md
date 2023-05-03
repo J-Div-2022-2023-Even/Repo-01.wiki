@@ -58,6 +58,14 @@ Cost | -5  | It uses thermal sensor to detect humans, which is very expensive.
 
 ## Design 5
 
+# Subsystem List
+SL. No. | Subsystem
+1 | Motion of bot
+2 | Adhering to the rope
+3 | Detecting humans
+4 | Dropping payload
+
+
 
 
 
