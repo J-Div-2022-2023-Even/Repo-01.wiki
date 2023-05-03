@@ -16,7 +16,7 @@ Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design
 Safety | 8 |  0 | Datum | + |   |  
 Ease of use | 7 |  0 | Datum | 0 |   |  
 Portability | 4 | +  | Datum | - |   |  
-Use of standard parts | 0 |   | Datum | 0 |   |  
+Use of standard parts | 5|  0 | Datum | 0 |   |  
 Cost | 5 | -  | Datum | - |   |  
 Score(+) |   4|  | 0  | 8 |   |  
 Score (-) | 5  |  | 0  | 9 |   |  
@@ -31,7 +31,6 @@ Ease of Use | 0  |  It is loaded manually.
 Portability |  -4 | The bot has to be dismantled to port the bot. 
 Use of Standard Parts | 0  |similar standard parts are used.
 Cost | -5  | Thermal sensors are used making it expensive.
-![WhatsApp Image 2023-05-03 at 9 23 31 PM](https://user-images.githubusercontent.com/130586762/235999239-e330dd1b-a76f-4320-b35a-9d89dfa0c1f7.jpeg)
 
 ## Design 2
 Objective | Score Allocated | Justification for the Score
