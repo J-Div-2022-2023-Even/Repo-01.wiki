@@ -13,18 +13,24 @@ Cost | 5
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5
 -- | -- | -- | -- | -- | -- | --
-Safety | 8 |   | Datum | + |   |  
-Ease of use | 7 |   | Datum | 0 |   |  
-Portability | 4 |   | Datum | - |   |  
-Use of standard parts | 5 |   | Datum | 0 |   |  
-Cost | 5 |   | Datum | - |   |  
-Score(+) |   |  | 0  | 8 |   |  
-Score (-) |   |  | 0  | 9 |   |  
-Total |   |   |  | -1 |   |  
+Safety | 8 |  0 | Datum | + |   |  
+Ease of use | 7 |  0 | Datum | 0 |   |  
+Portability | 4 | +  | Datum | - |   |  
+Use of standard parts | 0 |   | Datum | 0 |   |  
+Cost | 5 | -  | Datum | - |   |  
+Score(+) |   4|  | 0  | 8 |   |  
+Score (-) | 5  |  | 0  | 9 |   |  
+Total |   |  -1 |  | -1 |   |  
 
 # Justification for score
 ## Design 1
-
+Objective | Score Allocated | Justification for the Score
+-- | -- | --
+Safety | 0 |4 gripped wheels are used in the design,where 2 are vertical and free moving and other 2 are horizontal and motorized giving it maximum stability
+Ease of Use | 0  |  It is loaded manually.
+Portability |  -4 | The bot has to be dismantled to port the 
+Use of Standard Parts | 0  |similar standard parts are used.
+Cost | -5  | Thermal sensors are used making it expensive.
 
 ## Design 2
 Objective | Score Allocated | Justification for the Score
@@ -34,6 +40,7 @@ Ease of Use | 0  | Reference
 Portability | 0 | Reference
 Use of Standard Parts | 0  | Reference
 Cost | 0  | Reference
+
 
 ## Design 3
 Objective | Score Allocated | Justification for the Score
